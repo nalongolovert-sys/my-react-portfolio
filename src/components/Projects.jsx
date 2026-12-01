@@ -1,6 +1,6 @@
 
 import student from "../assets/images/student.png";
-import calculator from "../assets/images/s1.png";
+import calculator from "../assets/images/S1.png";
 import flyer from "../assets/images/flyer.png";
 import izas from "../assets/images/IZAS LOGO.jpg";
 
